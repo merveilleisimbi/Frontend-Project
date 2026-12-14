@@ -1,0 +1,179 @@
+body{
+    margin: 0;
+}
+nav {
+    background-color:white;
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    position:sticky;
+    top: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+    width:100%;
+}
+.nav-link a{
+    color: black;
+    font-size: 25px;
+    font-weight:700px;
+text-decoration: none;
+
+
+}
+.nav-link > a {
+    font-size:25px;
+    font-weight:700;
+}
+.nav {
+    display:flex;
+    gap:25px;
+    align-items: center;
+   
+}
+.nav a {
+    font-size: 18px;
+    font-weight:bold;
+}
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    padding: 50px 30px;
+    gap: 40px;
+    background-color:antiquewhite;
+    border-bottom: 2px solid black;
+    min-height: 450px;
+    box-sizing: border-box;
+}
+.nav-links p{
+    font-size: 36px;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+.nav-links p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+.image img {
+    width: 550px;
+    max-width: 100%;
+}
+.nav-buttons {
+    display:flex;
+    gap:15px;
+    margin-top: 15px;
+    align-items: flex-start;
+}
+button {
+    border: 2px solid black;
+    padding:12px 16px;
+    font-weight: bold;
+    height: auto;
+    width: auto;
+}
+button:last-of-type {
+    background-color: antiquewhite;
+}
+button:hover {
+    background-color: black;
+    color: white;
+}
+
+
+
+
+.benefits-section {
+    background-color: white;
+    padding: 50px 30px;
+}
+.intro-heading {
+    font-size: 36px;
+    text-align: center;
+    max-width: 700px;
+    margin:0 auto;
+    line-height: 1.1;
+}
+.benefits-heading {
+    font-size: 26px;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 90px;
+    line-height: 1.5;
+    font-weight: normal;
+}
+
+
+.benefits-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 1000px;
+    margin:auto;
+    gap: 24px;
+}
+.benefit-1 {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    border:2px solid black;
+    gap: 20px;
+}
+
+
+
+
+.benefit-1 p {
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: center;
+    flex: 1;
+}
+.get-started {
+    width: 100%;
+    text-align:center;
+    margin-top:50px;
+    padding-bottom: 50px;
+}
+.start-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+.footer {
+background-color: black;
+text-align: center;
+color: white;
+padding: 40px 30px;
+min-height: 150px;
+}
+.copyright {
+    font-size: 16px;
+    margin-bottom:25px;
+}
+.footer-links {
+display: flex;
+justify-content: space-evenly;
+gap: 120px;
+align-items: center;
+margin:auto;
+}
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+.a4{
+    display:flex;
+    text-align: center;
+    justify-content: center;
+}
+
